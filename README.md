@@ -21,7 +21,7 @@
 
 ---
 
-## `whoami` — Hola, soy Pablo 👋
+## Hola, soy Pablo 👋
 
 Soy estudiante de **Ingeniería de Sistemas e Informática en la UTP** (8.º ciclo culminado; egreso previsto: **2027-II**), enfocado en desarrollo **Backend y Full-Stack**.
 
@@ -93,16 +93,6 @@ Participé en la integración de módulos y flujos de extremo a extremo:
 
 **Stack:** Angular 20 · TypeScript · Signals · SCSS · Java · Spring Boot · Spring Data JPA.
 
-### 03 · Veterinaria Oyanguren — Sistema de gestión veterinaria
-
-**Fork académico modificado · Repositorio público**
-
-Plataforma web orientada a la gestión multisede de citas, clientes, mascotas, historiales clínicos y una cola de emergencias. El repositorio público es un fork de [ariancerna/veterinaria-oyanguren](https://github.com/ariancerna/veterinaria-oyanguren); por transparencia, lo presento como una versión modificada basada en ese proyecto, no como autoría exclusiva.
-
-**Stack visible en el repositorio:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · React · Vite · Tailwind CSS · JWT / RBAC.
-
-[Ver repositorio y código](https://github.com/Manuel-ED/veterinaria-oyanguren)
-
 ---
 
 ## Formación
@@ -110,22 +100,8 @@ Plataforma web orientada a la gestión multisede de citas, clientes, mascotas, h
 **Universidad Tecnológica del Perú (UTP)** — Ingeniería de Sistemas e Informática  
 2023 – presente · 8.º ciclo culminado · Egreso previsto: **2027-II**
 
-**Formación complementaria**
-
-- Cloud Computing — UNI (2025).
-- Network Defense — Cisco Networking Academy (2025).
-- Endpoint Security — Cisco Networking Academy (2025).
-- Introduction to Cybersecurity — Cisco Networking Academy (2025).
-
-## Más allá del código
-
-Antes de concentrarme en desarrollo de software, participé en procesos de logística, almacén y control de inventarios en entidades públicas. Esa experiencia me dejó una perspectiva práctica sobre **trazabilidad, consistencia de la información, orden operativo y responsabilidad con los datos**.
-
-Actualmente me interesa seguir creciendo en ingeniería backend, diseño de APIs, seguridad aplicada, pruebas automatizadas y despliegue continuo. Estoy abierto a **prácticas preprofesionales, oportunidades junior y colaboraciones técnicas**.
-
 ## Mi actividad en GitHub 🐍
 
-La animación se genera automáticamente a partir de tu gráfico de contribuciones. Para activarla, añade el workflow `snake.yml` incluido en este paquete a `.github/workflows/` y ejecuta una vez la acción desde la pestaña **Actions**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manuel-ED/Manuel-ED/output/github-contribution-grid-snake-dark.svg" />
